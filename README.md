@@ -58,6 +58,15 @@ Portfolio that boots like an early-2000s PC, with windows, a Start menu and buil
 </details>
 
 <details>
+<summary><b>thilix-codex</b> · interactive projects book &nbsp;<img src="./assets/badges/demo-live-3fb950.svg" alt="demo live"/></summary>
+<br>
+
+My portfolio's projects as a magazine-style book on a desk: realistic page curls, drag, swipe or arrow keys, a page-turn sound and a full-screen reading mode.<br>
+`React` `TypeScript` `StPageFlip` `Web Audio` · [**Repo →**](https://github.com/ThiliX/ThiliX.github.io) · [**▶ Open the book**](https://thilix.github.io/#projects)
+
+</details>
+
+<details>
 <summary><b>devops-practical</b> · CI → Docker Hub → K8s &nbsp;<img src="https://github.com/ThiliX/devops-practical/actions/workflows/ci.yml/badge.svg" alt="CI"/> <img src="./assets/badges/chaos-self-healed-fc3f3f.svg" alt="chaos test: self-healed"/></summary>
 <br>
 
@@ -72,7 +81,13 @@ side quests   AI & automation · Discord bots · UI/UX
 status        ● open to internships
 ```
 
-➡️ More on my **[portfolio](https://thilix.github.io/)**.
+<div align="center">
+
+<a href="https://thilix.github.io/#projects"><img src="./assets/codex.webp" width="100%" alt="The ThiliX Codex: a closed black-and-orange book lying on a slate desk next to a laptop, and the same book open at the Servora chapter"/></a>
+
+📖 **Flip through every project in [The ThiliX Codex](https://thilix.github.io/#projects)**, the interactive book on my portfolio.
+
+</div>
 
 ---
 
