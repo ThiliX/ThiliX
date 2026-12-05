@@ -40,6 +40,15 @@ Cited answers from each business's own documents, Row-Level Security isolation a
 </details>
 
 <details>
+<summary><b>riftpanel</b> · comic reader with real page curls &nbsp;<img src="./assets/badges/release-v2-0-0-8957e5.svg" alt="release v2.0.0"/> <img src="./assets/badges/tests-403-passing-3fb950.svg" alt="tests: 403 passing"/></summary>
+<br>
+
+Windows comic reader that feels like a real book: GPU page curls, a series-aware library and a shader-drawn galaxy theme.<br>
+`Python` `Qt 6 / QML` `GLSL` `SQLite` · [**Repo →**](https://github.com/ThiliX/RiftPanel) · [**⬇ Download**](https://github.com/ThiliX/RiftPanel/releases/tag/v2.0.0)
+
+</details>
+
+<details>
 <summary><b>talentiq</b> · AI recruitment (team) &nbsp;<img src="./assets/badges/net-core-512bd4.svg" alt=".NET"/> <img src="./assets/badges/role-ai-module-6e7681.svg" alt="role: AI module"/></summary>
 <br>
 
